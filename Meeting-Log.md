@@ -6,3 +6,5 @@ A log of group meetings, any meeting minutes, and progress updates.
 
 * Collaboratively determined risk levels and story points for each user story given in project specifications.
 * Added user stories as Github Issues with descriptions and risk level/story point labels to project board.
+* Created the Storyboard and UI Mockups on Figma
+* Added CRC Cards in the Github Wiki Section
