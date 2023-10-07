@@ -31,3 +31,12 @@ Welcome to the Omninventory wiki!
     <td>zschmidt</td>
   </tr>
 </table>
+
+## Project Milestones
+* Part 2:
+
+
+* Part 3:
+
+
+* Part 4:
