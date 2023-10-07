@@ -16,4 +16,8 @@
     <td>Kevin Huang</td>
     <td>xuyang4</td>
   </tr>
+  <tr>
+    <td>Rose Nguyen</td>
+    <td>nlnguyen</td>
+  </tr>
 </table>
