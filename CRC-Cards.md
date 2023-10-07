@@ -4,6 +4,4 @@
 
 |Responsibilities|Collaborators|
 |---|---|
-|- Responsibility 1
-- Responsibility 2|- Collaborator 1
-- Collaborator 2|
+|<ul><li>Responsibility 1</li><li>Responsibility 2</li>|<ul><li>Collaborator 1</li><li>Collaborator 2</li>|
