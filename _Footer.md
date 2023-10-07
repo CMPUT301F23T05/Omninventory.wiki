@@ -20,4 +20,8 @@
     <td>Rose Nguyen</td>
     <td>nlnguyen</td>
   </tr>
+<tr>
+    <td>Zachary Schmidt</td>
+    <td>zschmidt</td>
+  </tr>
 </table>
