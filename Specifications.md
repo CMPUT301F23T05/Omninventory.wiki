@@ -9,8 +9,7 @@ US 01.01.01 | As an owner, I want to add an item to my items, with a date of pur
 US 01.02.01 | As an owner, I want to view an item and its details. | Low | 2
 US 01.03.01 | As an owner, I want to edit the details of an item. | Medium | 8
 
-US 01.04.01
-As an owner, I want to delete an item.
+US 01.04.01 | As an owner, I want to delete an item.
 
 List of Items
 
