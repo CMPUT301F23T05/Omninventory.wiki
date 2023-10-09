@@ -43,8 +43,27 @@
 
 ## ItemActivity
 
-|Responsibilities|Collaborators|
-|Display the list of Items taken from ItemList (which is stored in ItemListManager)|ItemListManager|
-|Display a button that allows the user to add an Item in the list|ItemEditActivity|
-|Display a button that allows the user to view/edit an Item in the list|ItemEditActivity|
-|Display a button that allows the user to delete an Item in the list|ItemListManager|
+<table>
+  <thead>
+    <tr>
+      <th>Responsibilities</th>
+      <th>Collaborators</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Display the list of Items taken from ItemList (which is stored in ItemListManager)</td>
+      <td>ItemListManager</td>
+    </tr>
+    <tr>
+      <td>Display a button that allows the user to add an Item in the list</td>
+      <td>ItemEditActivity</td>
+    </tr>
+    <tr>
+      <td>Display a button that allows the user to view/edit an Item in the list</td>
+      <td>ItemEditActivity</td>
+    </tr>
+    <tr>
+      <td>Display a button that allows the user to delete an Item in the list</td>
+      <td>ItemListManager</td>
+    </tr>
