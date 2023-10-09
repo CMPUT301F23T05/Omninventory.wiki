@@ -1,11 +1,18 @@
 # CRC Cards
 
 ## Item
-
-|Responsibilities|Collaborators|
-|---|---|
-|Store a Date of purchase/acquisition||
-|---|---|
+<table>
+  <thead>
+    <tr>
+      <th>Responsibilities</th>
+      <th>Collaborators</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Store a Date of purchase/acquisition</td>
+      <td></td>
+    </tr>
 |Store a brief description||
 |---|---|
 |Store a make||
