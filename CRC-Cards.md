@@ -17,11 +17,28 @@
       <td>Store a brief description</td>
       <td></td>
     </tr>
-|Store a make||
-|Store a model||
-|Store a serial number (if applicable)||
-|Store an estimated value||
-|Store a comment||
+    <tr>
+      <td>Store a make</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Store a model</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Store a serial number (if applicable)</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Store an estimated value</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Store a comment</td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
 
 
 ## ItemActivity
