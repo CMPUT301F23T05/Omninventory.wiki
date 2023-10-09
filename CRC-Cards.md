@@ -13,7 +13,10 @@
       <td>Store a Date of purchase/acquisition</td>
       <td></td>
     </tr>
-|Store a brief description||
+    <tr>
+      <td>Store a brief description</td>
+      <td></td>
+    </tr>
 |Store a make||
 |Store a model||
 |Store a serial number (if applicable)||
