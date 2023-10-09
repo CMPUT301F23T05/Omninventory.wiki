@@ -42,7 +42,6 @@
 
 
 ## ItemActivity
-
 <table>
   <thead>
     <tr>
@@ -67,3 +66,25 @@
       <td>Display a button that allows the user to delete an Item in the list</td>
       <td>ItemListManager</td>
     </tr>
+
+
+## ItemListManager
+<table>
+  <thead>
+    <tr>
+      <th>Responsibilities</th>
+      <th>Collaborators</th>
+    </tr>
+  </thead>
+</table>
+
+
+## ItemEditActivity
+<table>
+  <thead>
+    <tr>
+      <th>Responsibilities</th>
+      <th>Collaborators</th>
+    </tr>
+  </thead>
+</table>
