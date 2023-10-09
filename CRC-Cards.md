@@ -66,6 +66,8 @@
       <td>Display a button that allows the user to delete an Item in the list</td>
       <td>ItemListManager</td>
     </tr>
+  </tbody>
+</table>
 
 
 ## ItemListManager
