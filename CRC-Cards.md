@@ -78,6 +78,40 @@
       <th>Collaborators</th>
     </tr>
   </thead>
+  <tbody>
+    <tr>
+      <td>Maintain a current list of Items</td>
+      <td>Item</td>
+    </tr>
+    <tr>
+      <td>Display relevant/truncated details of each Item</td>
+      <td>Item</td>
+    </tr>
+    <tr>
+      <td>Maintain a running sum of total estimated value of Items in the list</td>
+      <td>Item</td>
+    </tr>
+    <tr>
+      <td>Maintain a pointer to the currently "selected" Items in the list</td>
+      <td>Item</td>
+    </tr>
+    <tr>
+      <td>Allow the list of Items to be sorted by date, description, make, or estimated value by ascending or descending order</td>
+      <td>Item</td>
+    </tr>
+    <tr>
+      <td>Allow the list of Items to be filtered by date range</td>
+      <td>Item</td>
+    </tr>
+    <tr>
+      <td>Allow the list of Items to be filtered by description keywords</td>
+      <td>Item</td>
+    </tr>
+    <tr>
+      <td>Allow the list of Items to be filtered by make</td>
+      <td>Item</td>
+    </tr>
+  </tbody>
 </table>
 
 
@@ -89,4 +123,6 @@
       <th>Collaborators</th>
     </tr>
   </thead>
+  <tbody>
+  </tbody>
 </table>
