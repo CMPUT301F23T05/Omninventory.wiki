@@ -1,42 +1,23 @@
 Welcome to the Omninventory wiki!
 
 ## Members
-<table>
-  <tr>
-    <th>Name</th>
-    <th>CCID</th>
-  </tr>
-  <tr>
-    <td>Aron Gu</td>
-    <td>agu1</td>
-  </tr>
-  <tr>
-    <td>Castor Shem</td>
-    <td>nshem</td>
-  </tr>
-  <tr>
-    <td>Kevin Huang</td>
-    <td>xuyang4</td>
-  </tr>
-  <tr>
-    <td>Rose Nguyen</td>
-    <td>nlnguyen</td>
-  </tr>
-  <tr>
-    <td>Patrick Harvey</td>
-    <td>psharvey</td>
-  </tr>
-  <tr>
-    <td>Zachary Schmidt</td>
-    <td>zschmidt</td>
-  </tr>
-</table>
+Name | CCID | Github
+--- | --- | ---
+Aron Gu | agu1 | arongu321
+Castor Shem | nshem | castorway
+Kevin Huang | xuyang4 | Kevin-was-here
+Rose Nguyen | nlnguyen | nlhn
+Patrick Harvey | psharvey | PatchyH
+Zachary Schmidt | zschmidt | ZacharySchmidt0
 
 ## Project Milestones
-* Part 2:
+### Part 2 - Preparation
+1. [Product Backlog](https://github.com/orgs/CMPUT301F23T05/projects/5)
+    * Our backlog is implemented using a Github Kanban board, and contains initial user stories (also found in the [specifications](https://github.com/CMPUT301F23T05/Omninventory/wiki/Specifications)), project deliverables, and any other tasks that arise.
+2. [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F23T05/Omninventory/wiki/User-Storyboard-and-Interface-Mockups)
+3. [Object-Oriented Analysis](https://github.com/CMPUT301F23T05/Omninventory/wiki/CRC-Cards)
+4. Tool Use
 
+### Part 3 - Half-way Checkpoint
 
-* Part 3:
-
-
-* Part 4:
+### Part 4 - Final Checkpoint
