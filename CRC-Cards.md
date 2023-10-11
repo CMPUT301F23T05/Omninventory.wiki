@@ -124,5 +124,13 @@
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td>Fill in fields with the values of the Item to be edited.</td>
+      <td>Item, ItemActivity</td>
+    </tr>
+    <tr>
+      <td>Change the values of the Item</td>
+      <td>Item, ItemListManager</td>
+    </tr>
   </tbody>
 </table>
