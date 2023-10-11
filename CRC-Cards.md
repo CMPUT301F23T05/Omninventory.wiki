@@ -134,3 +134,23 @@
     </tr>
   </tbody>
 </table>
+
+## User
+<table>
+  <thead>
+    <tr>
+      <th>Responsibilities</th>
+      <th>Collaborators</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Store a unique username for each user</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Tie a unique user id to a document in firebase for that user's list of items</td>
+      <td>FireBaseManager</td>
+    </tr>
+  </tbody>
+</table>
