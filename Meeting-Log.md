@@ -12,5 +12,8 @@ A log of group meetings, any meeting minutes, and progress updates.
 
 ## 2023-10-11 (Lab Stand-Up Meeting)
 
-Meeting Minutes
-* Need to add labels to User Stories to backlog for which will be released by half-way and which completed after.
+* Went over progess, project backlog, and wiki pages
+* We need to indicate which user stories we want to complete for Part 3 (halfway point) and which for Part 4 (completion point) in the backlog; can be done with another tag
+* For each deliverable, note who did what (could be on Home page with milestones)
+* No rigid guideline for mockups, we can update them based on feedback and practicality later
+* TAs may look at Github insights for contributions, also group member feedback later on
