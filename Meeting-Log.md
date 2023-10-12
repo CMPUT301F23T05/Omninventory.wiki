@@ -13,4 +13,4 @@ A log of group meetings, any meeting minutes, and progress updates.
 ## 2023-10-11 (Lab Stand-Up Meeting)
 
 Meeting Minutes
-* 
+* Need to add labels to User Stories to backlog for which will be released by half-way and which completed after.
