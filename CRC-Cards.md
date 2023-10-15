@@ -173,7 +173,7 @@
       <td>FireStoreManager</td>
     </tr>
     <tr>
-      <td>Store the user's email</td>
+      <td>Store the user's email if applicable</td>
       <td>FireStoreManager</td>
     </tr>
     <tr>
