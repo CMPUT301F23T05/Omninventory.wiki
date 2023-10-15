@@ -403,3 +403,42 @@
       <td>TagListManager</td>
     </tr>
 </table>
+
+
+# Photos
+
+### TakePhotoActivity
+<table>
+  <thead>
+    <tr>
+       <th>Responsibilities</th>
+       <th>Collaborators</th>
+    </tr>
+    <tr>
+      <td>Button to Take a Picture With the Phone's Camera</td>
+      <td>CameraX (or other Android camera API)</td>
+    </tr>
+    <tr>
+      <td>Attach a Photo to an Item</td>
+      <td>Item</td>
+    </tr>
+  </thead>
+</table>
+
+### PhotoGalleryActivity
+<table>
+  <thead>
+    <tr>
+       <th>Responsibilities</th>
+       <th>Collaborators</th>
+    </tr>
+    <tr>
+      <td>Display the Device's Photo Gallery</td>
+      <td>MediaStore (to access the camera roll)</td>
+    </tr>
+    <tr>
+      <td>Attach a Photo to an Item</td>
+      <td>Item</td>
+    </tr>
+  </thead>
+</table>
