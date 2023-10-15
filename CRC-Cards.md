@@ -1,6 +1,6 @@
 # CRC Cards
-# Item
 ## Item
+### Item
 <table>
   <thead>
     <tr>
@@ -41,7 +41,7 @@
 </table>
 
 
-## ItemActivity
+### ItemActivity
 <table>
   <thead>
     <tr>
@@ -78,7 +78,7 @@
 </table>
 
 
-## ItemListManager
+### ItemListManager
 <table>
   <thead>
     <tr>
@@ -123,7 +123,7 @@
 </table>
 
 
-## ItemEditActivity
+### ItemEditActivity
 <table>
   <thead>
     <tr>
@@ -196,8 +196,8 @@
     </tr>
   </thead>
 </table>
-
 ## Tag
+### Tag
 <table>
   <thead>
     <tr>
@@ -211,6 +211,16 @@
     <tr>
       <td>Store a list of items associated with this tag</td>
       <td>Item</td>
+    </tr>
+  </thead>
+</table>
+
+### TagManager
+<table>
+  <thead>
+    <tr>
+       <th>Responsibilities</th>
+       <th>Collaborators</th>
     </tr>
   </thead>
 </table>
