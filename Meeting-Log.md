@@ -17,3 +17,6 @@ A log of group meetings, any meeting minutes, and progress updates.
 * For each deliverable, note who did what (could be on Home page with milestones)
 * No rigid guideline for mockups, we can update them based on feedback and practicality later
 * TAs may look at Github insights for contributions, also group member feedback later on
+
+## 2023-10-14 (Team Work Session)
+* Continued work on UI diagrams. Generally, worked on diagrams for adding an item, editing and viewing an item, photo-related functionality, filters, tags, user profile, authentication, etc.
