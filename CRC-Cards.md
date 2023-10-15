@@ -210,7 +210,7 @@
     </tr>
     <tr>
       <td>Store a list of items associated with this tag</td>
-      <td></td>
+      <td>Item</td>
     </tr>
   </thead>
 </table>
