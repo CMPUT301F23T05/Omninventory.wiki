@@ -10,19 +10,19 @@
   <tbody>
     <tr>
       <td>Store a Date of purchase/acquisition</td>
-      <td></td>
+      <td>FireStoreManager</td>
     </tr>
     <tr>
       <td>Store a brief description</td>
-      <td></td>
+      <td>FireStoreManager</td>
     </tr>
     <tr>
       <td>Store a make</td>
-      <td></td>
+      <td>FireStoreManager</td>
     </tr>
     <tr>
       <td>Store a model</td>
-      <td></td>
+      <td>FireStoreManager</td>
     </tr>
     <tr>
       <td>Store a serial number (if applicable)</td>
@@ -30,11 +30,11 @@
     </tr>
     <tr>
       <td>Store an estimated value</td>
-      <td></td>
+      <td>FireStoreManager</td>
     </tr>
     <tr>
       <td>Store a comment</td>
-      <td></td>
+      <td>FireStoreManager</td>
     </tr>
   </tbody>
 </table>
