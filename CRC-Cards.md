@@ -308,11 +308,11 @@
       <td>User, Item</td>
     </tr>
     <tr>
-      <td>Update an Exiting Item Owned by a User</td>
+      <td>Update an Existing Item Owned by a User</td>
       <td>User, Item</td>
     </tr>
     <tr>
-      <td>Remove an Exiting Item Owned by a User</td>
+      <td>Remove an Existing Item Owned by a User</td>
       <td>User, Item</td>
     </tr>
   </tbody>
