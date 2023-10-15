@@ -264,3 +264,20 @@
     </tr>
   </thead>
 </table>
+
+### FilterTagsActivity
+<table>
+  <thead>
+    <tr>
+       <th>Responsibilities</th>
+       <th>Collaborators</th>
+    </tr>
+    <tr>
+      <td>Show list of tags from tag list</td>
+      <td>TagManager</td>
+    </tr>
+    <tr>
+      <td>Allow user to check tags they want to filter items by</td>
+      <td></td>
+    </tr>
+</table>
