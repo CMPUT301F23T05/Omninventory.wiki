@@ -318,7 +318,7 @@
   </thead>
 </table>
 
-### TagManager
+### TagListManager
 <table>
   <thead>
     <tr>
@@ -333,6 +333,10 @@
       <td>Get the number of items using each tag</td>
       <td>Tag</td>
     </tr>
+    <tr>
+      <td>Maintain a pointer to the currently "selected" Tags in the list</td>
+      <td>Tag</td>
+    </tr>
   </thead>
 </table>
 
@@ -345,19 +349,23 @@
     </tr>
     <tr>
       <td>Show list of tags with its tag name and number of items using the tag</td>
-      <td>TagManager</td>
+      <td>TagListManager</td>
     </tr>
     <tr>
-      <td>Allow user to delete selected tags</td>
-      <td>TagManager</td>
+      <td>Display a button icon to allow user to delete selected tags</td>
+      <td>TagListManager</td>
     </tr>
     <tr>
-      <td>Allow user to add new tag</td>
-      <td>Tag, TagManager</td>
+      <td>Display a button icon to allow user to add new tag</td>
+      <td>Tag, TagListManager</td>
     </tr>
     <tr>
       <td>Allow user to edit tag name directly by clicking on the name field</td>
-      <td>TagManager</td>
+      <td>TagListManager</td>
+    </tr>
+    <tr>
+      <td>Allow user to select a number of tags</td>
+      <td>TagListManager</td>
     </tr>
   </thead>
 </table>
@@ -371,7 +379,7 @@
     </tr>
     <tr>
       <td>Show list of tags from tag list</td>
-      <td>TagManager</td>
+      <td>TagListManager</td>
     </tr>
     <tr>
       <td>Allow user to check tags they want to filter items by</td>
@@ -388,6 +396,6 @@
     </tr>
     <tr>
       <td>Allow user to configure which tags have priority when sorting items by tag</td>
-      <td>TagManager</td>
+      <td>TagListManager</td>
     </tr>
 </table>
