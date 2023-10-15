@@ -175,7 +175,7 @@
     </tr>
     <tr>
       <td>Button to Filter By Tags</td>
-    <td>ItemListManager</td>
+    <td>Switch to FilterTagsActivity</td>
     </tr>
   </tbody>
 </table>
