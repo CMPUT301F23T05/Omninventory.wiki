@@ -131,11 +131,11 @@
       <td>PhotoGalleryActivity</td>
     </tr>
     <tr>
-      <td>Display camera icon near description to allow user to scan barcode for the item with the camera</td>
+      <td>Display camera icon near description header to allow user to scan barcode for the item with the camera</td>
       <td>BarcodeScanActivity</td>
     </tr>
     <tr>
-      <td>Display camera icon near serial number to allow user to scan serial number for the item with the camera</td>
+      <td>Display camera icon near serial number header to allow user to scan serial number for the item with the camera</td>
       <td>SerialNumberScanActivity</td>
     </tr>
     <tr>
