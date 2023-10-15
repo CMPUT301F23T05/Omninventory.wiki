@@ -148,6 +148,8 @@
 </table>
 
 ## User
+
+### User
 <table>
   <thead>
     <tr>
@@ -187,7 +189,9 @@
   </tbody>
 </table>
 
-## FireStoreManager
+## Databases
+
+### FireStoreManager
 <table>
   <thead>
     <tr>
