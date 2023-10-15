@@ -232,5 +232,9 @@
       <td>Maintain a list of tags</td>
       <td>Tag</td>
     </tr>
+    <tr>
+      <td>Get the number of items using each tag</td>
+      <td>Tag</td>
+    </tr>
   </thead>
 </table>
