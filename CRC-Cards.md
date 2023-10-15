@@ -360,3 +360,16 @@
       <td></td>
     </tr>
 </table>
+
+### ApplyTagsActivity
+<table>
+  <thead>
+    <tr>
+       <th>Responsibilities</th>
+       <th>Collaborators</th>
+    </tr>
+    <tr>
+      <td>Allow user to configure which tags have priority when sorting items by tag</td>
+      <td>TagManager</td>
+    </tr>
+</table>
