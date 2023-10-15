@@ -158,7 +158,7 @@
   <tbody>
     <tr>
       <td>Store a unique username for each user</td>
-      <td></td>
+      <td>FireStoreManager</td>
     </tr>
     <tr>
       <td>Tie a unique user id to a document in firebase for that user's list of items</td>
@@ -166,23 +166,23 @@
     </tr>
     <tr>
       <td>Store the user's first name</td>
-      <td></td>
+      <td>FireStoreManager</td>
     </tr>
     <tr>
       <td>Store the user's last name</td>
-      <td></td>
+      <td>FireStoreManager</td>
     </tr>
     <tr>
       <td>Store the user's email</td>
-      <td></td>
+      <td>FireStoreManager</td>
     </tr>
     <tr>
       <td>Store the user's password</td>
-      <td></td>
+      <td>FireStoreManager</td>
     </tr>
     <tr>
       <td>Store the user's profile picture if applicable</td>
-      <td></td>
+      <td>FireStoreManager</td>
     </tr>
   </tbody>
 </table>
