@@ -1,4 +1,4 @@
-## Item
+# Item
 ### Item
 <table>
   <thead>
@@ -145,7 +145,7 @@
   </tbody>
 </table>
 
-## Sorting/Filtering
+# Sorting/Filtering
 ### SortFilterActivity
 <table>
   <thead>
@@ -178,7 +178,7 @@
   </tbody>
 </table>
 
-## User
+# User
 
 ### User
 <table>
@@ -220,7 +220,7 @@
   </tbody>
 </table>
 
-## Databases
+# Databases
 
 ### FireStoreManager
 <table>
@@ -232,7 +232,7 @@
   </thead>
 </table>
 
-## Tag
+# Tag
 
 ### Tag
 <table>
