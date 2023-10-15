@@ -26,7 +26,7 @@
     </tr>
     <tr>
       <td>Store a serial number (if applicable)</td>
-      <td></td>
+      <td>FireStoreManager</td>
     </tr>
     <tr>
       <td>Store an estimated value</td>
