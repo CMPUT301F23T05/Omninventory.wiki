@@ -123,8 +123,20 @@
   </thead>
   <tbody>
     <tr>
-      <td>Fill in fields with the values of the Item to be edited.</td>
+      <td>Fill in fields with the values of the Item to be edited</td>
       <td>Item, ItemActivity</td>
+    </tr>
+    <tr>
+      <td>Allow user to attach photo(s) to the item</td>
+      <td>PhotoGalleryActivity</td>
+    </tr>
+    <tr>
+      <td>Display camera icon near description to allow user to scan barcode for the item with the camera</td>
+      <td>BarcodeScanActivity</td>
+    </tr>
+    <tr>
+      <td>Display camera icon near serial number to allow user to scan serial number for the item with the camera</td>
+      <td>SerialNumberScanActivity</td>
     </tr>
     <tr>
       <td>Change the values of the Item</td>
