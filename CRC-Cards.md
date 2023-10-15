@@ -386,12 +386,16 @@
        <th>Collaborators</th>
     </tr>
     <tr>
-      <td>Show list of tags from tag list</td>
+      <td>Shows list of tags from tag list</td>
       <td>TagListManager</td>
     </tr>
     <tr>
-      <td>Allow user to check tags they want to filter items by</td>
+      <td>Allows user to check tags they want to filter items by</td>
       <td></td>
+    </tr>
+    <tr>
+      <td>Displays checkmark icon allowing user to confirm the tags to be used for filtering items</td>
+      <td>ItemActivity</td>
     </tr>
 </table>
 
@@ -403,7 +407,7 @@
        <th>Collaborators</th>
     </tr>
     <tr>
-      <td>Allow user to configure which tags have priority when sorting items by tag</td>
+      <td>Allows user to configure which tags have priority when sorting items by tag</td>
       <td>TagListManager</td>
     </tr>
 </table>
