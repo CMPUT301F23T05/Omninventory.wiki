@@ -295,6 +295,10 @@
       <td>Update an Exiting Item Owned by a User</td>
       <td>User, Item</td>
     </tr>
+    <tr>
+      <td>Remove an Exiting Item Owned by a User</td>
+      <td>User, Item</td>
+    </tr>
   </tbody>
 </table>
 
