@@ -196,3 +196,21 @@
     </tr>
   </thead>
 </table>
+
+## Tag
+<table>
+  <thead>
+    <tr>
+       <th>Responsibilities</th>
+       <th>Collaborators</th>
+    </tr>
+    <tr>
+      <td>Store the tag name</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Store a list of items associated with this tag</td>
+      <td></td>
+    </tr>
+  </thead>
+</table>
