@@ -248,7 +248,7 @@
     </tr>
     <tr>
       <td>Show list of tags with its tag name and number of items using the tag</td>
-      <td>Tag, TagManager</td>
+      <td>TagManager</td>
     </tr>
     <tr>
       <td>Allow user to delete selected tags</td>
@@ -260,7 +260,7 @@
     </tr>
     <tr>
       <td>Allow user to edit tag name directly by clicking on the name field</td>
-      <td>Tag, TagManager</td>
+      <td>TagManager</td>
     </tr>
   </thead>
 </table>
