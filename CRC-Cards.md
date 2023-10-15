@@ -224,5 +224,9 @@
        <th>Responsibilities</th>
        <th>Collaborators</th>
     </tr>
+    <tr>
+      <td>Maintain a list of tags</td>
+      <td>Tag</td>
+    </tr>
   </thead>
 </table>
