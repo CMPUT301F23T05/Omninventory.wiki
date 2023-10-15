@@ -452,9 +452,28 @@
       <td>ItemEditActivity</td>
     </tr>
     <tr>
-      <td>Access camera to take picture of barcode</td>
+      <td>Access camera to take a picture of barcode for the item</td>
       <td>CameraX</td>
     </tr>
 </table>
 
 ### SerialNumberScanActivity
+<table>
+  <thead>
+    <tr>
+       <th>Responsibilities</th>
+       <th>Collaborators</th>
+    </tr>
+    <tr>
+      <td>Display a cancel button to allow user to cancel scan for an item</td>
+      <td>ItemEditActivity</td>
+    </tr>
+    <tr>
+      <td>Display a confirm button to allow user to identify serial number from the image taken by camera</td>
+      <td>ItemEditActivity</td>
+    </tr>
+    <tr>
+      <td>Access camera to take a picture of serial number for the item</td>
+      <td>CameraX</td>
+    </tr>
+</table>
