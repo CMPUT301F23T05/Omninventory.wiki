@@ -278,6 +278,24 @@
       <th>Collaborators</th>
     </tr>
   </thead>
+  <tbody>
+    <tr>
+      <td>Add a New User to the Database</td>
+      <td>User</td>
+    </tr>
+    <tr>
+      <td>Retrieve All of a Given User's Items</td>
+      <td>User</td>
+    </tr>
+    <tr>
+      <td>Add an Item to a User's Collection of Items</td>
+      <td>User, Item</td>
+    </tr>
+    <tr>
+      <td>Update an Exiting Item Owned by a User</td>
+      <td>User, Item</td>
+    </tr>
+  </tbody>
 </table>
 
 # Tag
