@@ -147,6 +147,39 @@
   </tbody>
 </table>
 
+## Sorting/Filtering
+### SortFilterActivity
+<table>
+  <thead>
+    <tr>
+      <th>Responsibilities</th>
+      <th>Collaborators</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Dropdown to Select Sort By</td>
+    <td>ItemListManager</td>
+    </tr>
+    <tr>
+      <td>Button to Filter By Make</td>
+    <td>ItemListManager</td>
+    </tr>
+    <tr>
+      <td>Button to Filter By Date</td>
+    <td>ItemListManager</td>
+    </tr>
+    <tr>
+      <td>Button to Filter By Description</td>
+    <td>ItemListManager</td>
+    </tr>
+    <tr>
+      <td>Button to Filter By Tags</td>
+    <td>ItemListManager</td>
+    </tr>
+  </tbody>
+</table>
+
 ## User
 
 ### User
