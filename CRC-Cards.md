@@ -65,14 +65,6 @@
       <td>Display a button that allows the user to delete an Item in the list</td>
       <td>ItemListManager</td>
     </tr>
-    <tr>
-      <td>Take a photo and attach it to an Item</td>
-      <td>ItemListManager, CameraX (to take the picture)</td>
-    </tr>
-    <tr>
-      <td>Select a photo from the gallery and attach it to an Item</td>
-      <td>ItemListManager, MediaStore (to access the device's photo gallery)</td>
-    </tr>
   </tbody>
 </table>
 
