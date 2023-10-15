@@ -317,7 +317,7 @@
     </tr>
     <tr>
       <td>Store the tag name</td>
-      <td></td>
+      <td>FireStoreManager</td>
     </tr>
     <tr>
       <td>Store a list of items associated with this tag</td>
