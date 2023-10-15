@@ -1,6 +1,5 @@
-# CRC Cards
+# Item
 ## Item
-### Item
 <table>
   <thead>
     <tr>
@@ -41,7 +40,7 @@
 </table>
 
 
-### ItemActivity
+## ItemActivity
 <table>
   <thead>
     <tr>
@@ -77,8 +76,7 @@
   </tbody>
 </table>
 
-
-### ItemListManager
+## ItemListManager
 <table>
   <thead>
     <tr>
@@ -123,7 +121,7 @@
 </table>
 
 
-### ItemEditActivity
+## ItemEditActivity
 <table>
   <thead>
     <tr>
@@ -147,8 +145,8 @@
   </tbody>
 </table>
 
-## Sorting/Filtering
-### SortFilterActivity
+# Sorting/Filtering
+## SortFilterActivity
 <table>
   <thead>
     <tr>
@@ -180,9 +178,9 @@
   </tbody>
 </table>
 
-## User
+# User
 
-### User
+## User
 <table>
   <thead>
     <tr>
@@ -222,9 +220,9 @@
   </tbody>
 </table>
 
-## Databases
+# Databases
 
-### FireStoreManager
+## FireStoreManager
 <table>
   <thead>
     <tr>
@@ -234,9 +232,9 @@
   </thead>
 </table>
 
-## Tag
+# Tag
 
-### Tag
+## Tag
 <table>
   <thead>
     <tr>
@@ -254,7 +252,7 @@
   </thead>
 </table>
 
-### TagManager
+## TagManager
 <table>
   <thead>
     <tr>
@@ -272,7 +270,7 @@
   </thead>
 </table>
 
-### TagManagerActivity
+## TagManagerActivity
 <table>
   <thead>
     <tr>
@@ -298,7 +296,7 @@
   </thead>
 </table>
 
-### FilterTagsActivity
+## FilterTagsActivity
 <table>
   <thead>
     <tr>
