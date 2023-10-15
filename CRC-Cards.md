@@ -234,8 +234,12 @@
   </thead>
   <tbody>
     <tr>
-      <td></td>
-      <td></td>
+      <td>Check if Username and Password Match a User in the Database</td>
+      <td>FireStoreManager</td>
+    </tr>
+    <tr>
+      <td>Display a Button that Allows Switching to the Signup Screen</td>
+      <td>SignupActivity</td>
     </tr>
   </tbody>
 </table>
@@ -250,8 +254,8 @@
   </thead>
   <tbody>
     <tr>
-      <td></td>
-      <td></td>
+      <td>Display the User's Full Name, Username, and Email</td>
+      <td>User</td>
     </tr>
   </tbody>
 </table>
@@ -266,7 +270,15 @@
   </thead>
   <tbody>
     <tr>
-      <td></td>
+      <td>Create a New User Based on the Values Entered for First Name, Last Name, Username, Email, and Password</td>
+      <td>FireStoreManager, User</td>
+    </tr>
+    <tr>
+      <td>Display a Button that Allows Switching to the Login Screen</td>
+      <td>LoginActivity</td>
+    </tr>
+    <tr>
+      <td>Check that the Password and Confirm Password Fields Match</td>
       <td></td>
     </tr>
   </tbody>
