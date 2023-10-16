@@ -20,3 +20,6 @@ A log of group meetings, any meeting minutes, and progress updates.
 
 ## 2023-10-14 (Team Work Session)
 * Continued work on UI diagrams. Generally, worked on diagrams for adding an item, editing and viewing an item, photo-related functionality, filters, tags, user profile, authentication, etc.
+
+## 2023-10-15 (Team Work Session)
+* Continued work on UI diagrams, finished screen descriptions, and started on CRC cards.
