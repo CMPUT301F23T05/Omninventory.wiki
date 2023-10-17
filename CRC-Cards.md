@@ -50,12 +50,12 @@
   </thead>
   <tbody>
     <tr>
-      <td>Display the list of Items taken from ItemList (which is stored in ItemListManager)</td>
+      <td>Display the list of Items (stored in ItemListManager)</td>
       <td>ItemListManager</td>
     </tr>
     <tr>
-      <td>Display a button that allows the user to add an Item in the list</td>
-      <td>ItemEditActivity</td>
+      <td>Display a button that allows the user to add an Item to the list</td>
+      <td>ItemEditActivity (with all fields empty)</td>
     </tr>
     <tr>
       <td>Display a button that allows the user to view/edit an Item in the list</td>
@@ -94,7 +94,7 @@
       <td>Item</td>
     </tr>
     <tr>
-      <td>Allow the list of Items to be sorted by date, description, make, or estimated value by ascending or descending order</td>
+      <td>Allow the list of Items to be sorted by date, description, make, or estimated value in ascending or descending order</td>
       <td>Item</td>
     </tr>
     <tr>
@@ -123,7 +123,7 @@
   </thead>
   <tbody>
     <tr>
-      <td>Fill in fields with the values of the Item to be edited</td>
+      <td>Fill in fields with the values of the Item to be edited (leave all empty if adding an Item)</td>
       <td>Item, ItemActivity</td>
     </tr>
     <tr>
@@ -139,8 +139,8 @@
       <td>SerialNumberScanActivity</td>
     </tr>
     <tr>
-      <td>Change the values of the Item</td>
-      <td>Item, ItemListManager</td>
+      <td>Change any data fields of the Item</td>
+      <td>Item</td>
     </tr>
     <tr>
       <td>Perform input validation on entered values</td>
@@ -160,23 +160,23 @@
   </thead>
   <tbody>
     <tr>
-      <td>Dropdown to Select Sort By</td>
+      <td>Dropdown to select field to sort by</td>
     <td>ItemListManager</td>
     </tr>
     <tr>
-      <td>Button to Filter By Make</td>
+      <td>Button to filter by make</td>
     <td>ItemListManager</td>
     </tr>
     <tr>
-      <td>Button to Filter By Date</td>
+      <td>Button to filter by date</td>
     <td>ItemListManager</td>
     </tr>
     <tr>
-      <td>Button to Filter By Description</td>
+      <td>Button to filter by description</td>
     <td>ItemListManager</td>
     </tr>
     <tr>
-      <td>Button to Filter By Tags</td>
+      <td>Button to filter by tags</td>
     <td>Switch to FilterTagsActivity</td>
     </tr>
   </tbody>
