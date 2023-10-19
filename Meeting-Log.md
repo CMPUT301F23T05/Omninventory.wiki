@@ -23,3 +23,8 @@ A log of group meetings, any meeting minutes, and progress updates.
 
 ## 2023-10-15 (Team Work Session)
 * Continued work on UI diagrams, finished screen descriptions, and started on CRC cards.
+
+## 2023-10-18 (Lab Stand-Up Meeting)
+* We need to add more info to each user story; similar to Acceptance Criteria in example but doesn't need to be as detailed
+* The halfway checkpoints we added are good
+* For the UI diagram, our 'Edit Item' flow is okay. Saying 'this is similar to Edit Item, see that flow' for Add Item is okay. Not showing every different thing you can filter by in the 'Filter' flow is okay.
