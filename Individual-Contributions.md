@@ -10,7 +10,7 @@ Rose Nguyen | nlnguyen | nlhn
 Patrick Harvey | psharvey | PatchyH
 Zachary Schmidt | zschmidt | ZacharySchmidt0
 
-## Project Part 1
+## Project Part 2
 
 1. [Product Backlog](https://github.com/orgs/CMPUT301F23T05/projects/5)
     * Aron set up the Github kanban board for the user stories.
