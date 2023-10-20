@@ -18,6 +18,8 @@ Zachary Schmidt | zschmidt | ZacharySchmidt0
 3. [Object-Oriented Analysis](https://github.com/CMPUT301F23T05/Omninventory/wiki/CRC-Cards)
 4. Tool Use
 
+(Individual member contributions to each deliverable are described on the [Individual Contributions](https://github.com/CMPUT301F23T05/Omninventory/wiki/Individual-Contributions) page.)
+
 ### Part 3 - Half-way Checkpoint
 
 ### Part 4 - Final Checkpoint
