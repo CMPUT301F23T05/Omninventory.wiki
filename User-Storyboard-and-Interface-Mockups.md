@@ -1,6 +1,7 @@
 # Project Part 2 Storyboard and Interface Mockups
 * The user storyboard and interface mockups were done on Figma.
 * You may need to download the image or right-click and open it in a new tab to see the details/small text.
+* The 'Storyboard Sequences' image is quite large, and may take a moment to load.
 
 ## Screen Mockups & Descriptions
 
