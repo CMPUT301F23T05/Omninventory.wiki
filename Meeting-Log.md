@@ -29,8 +29,25 @@ A log of group meetings, any meeting minutes, and progress updates.
 * The halfway checkpoints we added are good
 * For the UI diagram, our 'Edit Item' flow is okay. Saying 'this is similar to Edit Item, see that flow' for Add Item is okay. Not showing every different thing you can filter by in the 'Filter' flow is okay.
 
-## 2023-10-25
+## 2023-10-25 (Lab Stand-Up Meeting)
 * TA will give us feedback, need to update our deliverables from Part 2
 * For Part 3 should have half-complete code, docs, UML from CRC cards
 * 2 types of tests; intents & unit tests
 * Project demo will happen after reading week
+
+## 2023-11-01 (Lab Stand-Up Meeting)
+* Progress:
+  * UI for homepage
+  * Skeletal list/item functionality, can view details of an item
+  * Started setting up Firebase connectivity
+  * Started writing test cases
+* Next steps: 
+  * functional app that implements half the user stories, and tests
+  * UML class diagram (associations, multiplicities); include in wiki
+  * For users: have distinct users with their own inventories, need login/signup
+* Weekly sprint planning:
+  * Castor: 01.02.01, 02.01.01 (next week: 01.01.01 01.03.01)
+  * Patrick: 03.01.01, 03.02.01 (next week: 03.03.01)
+  * Aron: 02.02.01 (next week: 01.04.01, 02.03.01, UML Class Diagrams)
+  * Kevin & Zachary: 02.04.01, 02.05.01, Test Cases (next week: 02.06.01, 02.07.01, Test Cases)
+  * Rose: Connect Project to Firebase Database (next week: 06.01.01)
