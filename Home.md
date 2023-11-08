@@ -33,8 +33,8 @@ Zachary Schmidt | zschmidt | ZacharySchmidt0
 6. [Product Backlog](https://github.com/orgs/CMPUT301F23T05/projects/5)
 7. UI Mockups & Storyboard Sequences
 8. Sprint Planning and Reviews
-    * Our tasks assigned for each weekly sprint are recorded on the Sprint Planning page.
-    * Our notes from the weekly sprint reviews with our TA are recorded on the Meeting Log page.
+    * Our tasks assigned for each weekly sprint are recorded on the [Sprint Planning](https://github.com/CMPUT301F23T05/Omninventory/wiki/Sprint-Planning) page.
+    * Our notes from the weekly sprint reviews with our TA are recorded on the [Meeting Log](https://github.com/CMPUT301F23T05/Omninventory/wiki/Meeting-Log) page.
 9. Demonstration
 10. Tool Use
 
