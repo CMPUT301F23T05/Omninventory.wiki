@@ -22,4 +22,20 @@ Zachary Schmidt | zschmidt | ZacharySchmidt0
 
 ### Part 3 - Half-way Checkpoint
 
+1. Addressing Feedback
+    * We didn't receive any corrections to our deliverables from Part 2.
+2. [Codebase](https://github.com/CMPUT301F23T05/Omninventory/tree/main/Project)
+    * The codebase is contained in the `main` branch of our repository, in the `Project/` directory.
+3. Code Documentation
+    * 
+4. [Test Cases](https://github.com/CMPUT301F23T05/Omninventory/tree/main/Project/app/src/androidTest/java/com/example/omninventory)
+5. [Object-Oriented Design](https://github.com/CMPUT301F23T05/Omninventory/wiki/Part-3-%E2%80%90-UML-Diagram)
+6. [Product Backlog](https://github.com/orgs/CMPUT301F23T05/projects/5)
+7. UI Mockups & Storyboard Sequences
+8. Sprint Planning and Reviews
+    * Our tasks assigned for each weekly sprint are recorded on the Sprint Planning page.
+    * Our notes from the weekly sprint reviews with our TA are recorded on the Meeting Log page.
+9. Demonstration
+10. Tool Use
+
 ### Part 4 - Final Checkpoint
