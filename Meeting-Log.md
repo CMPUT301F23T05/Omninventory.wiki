@@ -51,3 +51,17 @@ A log of group meetings, any meeting minutes, and progress updates.
   * Aron: 02.02.01 (next week: 01.04.01, 02.03.01, UML Class Diagrams)
   * Kevin & Zachary: 02.04.01, 02.05.01, Test Cases (next week: 02.06.01, 02.07.01, Test Cases)
   * Rose: Connect Project to Firebase Database (next week: 06.01.01)
+
+## 2023-11-08 (Lab Stand-Up Meeting)
+* Need to update UI storyboards in response to TA feedback
+* In demo:
+  * show realistic data inputs
+  * every member should show something in demo
+* Need test cases (both types) with realistic data
+* UML: just comment on major classes. need to add multiplicities
+* Clarifying questions:
+  * Name and description sort are lexicographical
+  * Would be better to be able to filter by multiple fields, but not strictly necessary
+  * For Javadocs, just @author tag is fine
+  * For sort by tags, also lexicographical
+  * Our tag ordering system is fine
