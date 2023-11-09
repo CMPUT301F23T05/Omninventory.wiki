@@ -7,3 +7,14 @@ Castor | US 01.01.01, US 01.02.01, US 01.03.01, US 02.01.01
 Kevin & Zachary | US 02.04.01, US 02.05.01, US 02.06.01, US 02.07.01, Test Cases
 Rose | Connect Project to Firebase Database, US 06.01.01
 Patrick | US 03.01.01, US 03.02.01, US 03.03.01
+
+## 2023-11-08
+
+Person | Tasks Planned
+--- | ---
+Aron | UML Class Diagrams
+Castor | Testing, UI Improvements
+Kevin | Test Cases
+Rose | Continuing US 06.01.01
+Patrick | Continuing US 03.01.01, US 03.02.01, US 03.03.01
+Zachary | Continuing US 02.04.01, US 02.05.01, US 02.06.01, US 02.07.01
