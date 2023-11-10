@@ -40,4 +40,6 @@ Zachary Schmidt | zschmidt | ZacharySchmidt0
 9. Demonstration
 10. Tool Use
 
+(Individual member contributions to each deliverable are described on the [Individual Contributions](https://github.com/CMPUT301F23T05/Omninventory/wiki/Individual-Contributions) page.)
+
 ### Part 4 - Final Checkpoint
