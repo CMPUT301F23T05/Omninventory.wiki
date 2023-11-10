@@ -24,9 +24,9 @@ Zachary Schmidt | zschmidt | ZacharySchmidt0
 
 1. Addressing Feedback
     * We updated the storyboard sequences in response to the comment we received on our storyboards from Part 2 (added more detail to sort and filter screens).
-2. [Codebase](https://github.com/CMPUT301F23T05/Omninventory/tree/main/Project)
+2. [Codebase](https://github.com/CMPUT301F23T05/Omninventory/tree/halfway_point/Project)
     * The codebase is contained in the `main` branch of our repository, in the `Project/` directory.
-3. [Code Documentation](https://github.com/CMPUT301F23T05/Omninventory/tree/main/doc/javadoc)
+3. [Code Documentation](https://github.com/CMPUT301F23T05/Omninventory/tree/halfway_point/doc/javadoc)
     * Our Javadocs are stored in the `docs/javadoc/` directory. We also aimed to ensure our code was well-documented throughout development.
 4. [Test Cases](https://github.com/CMPUT301F23T05/Omninventory/tree/main/Project/app/src/androidTest/java/com/example/omninventory)
 5. [Object-Oriented Design](https://github.com/CMPUT301F23T05/Omninventory/wiki/Part-3-%E2%80%90-UML-Diagram)
