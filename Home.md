@@ -26,8 +26,8 @@ Zachary Schmidt | zschmidt | ZacharySchmidt0
     * We didn't receive any corrections to our deliverables from Part 2.
 2. [Codebase](https://github.com/CMPUT301F23T05/Omninventory/tree/main/Project)
     * The codebase is contained in the `main` branch of our repository, in the `Project/` directory.
-3. Code Documentation
-    * 
+3. [Code Documentation](https://github.com/CMPUT301F23T05/Omninventory/tree/main/doc/javadoc)
+    * Our Javadocs are stored in the `docs/javadoc/` directory. We also aimed to ensure our code was well-documented throughout development.
 4. [Test Cases](https://github.com/CMPUT301F23T05/Omninventory/tree/main/Project/app/src/androidTest/java/com/example/omninventory)
 5. [Object-Oriented Design](https://github.com/CMPUT301F23T05/Omninventory/wiki/Part-3-%E2%80%90-UML-Diagram)
 6. [Product Backlog](https://github.com/orgs/CMPUT301F23T05/projects/5)
