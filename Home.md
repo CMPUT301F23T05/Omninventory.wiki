@@ -31,6 +31,7 @@ Zachary Schmidt | zschmidt | ZacharySchmidt0
 4. [Test Cases](https://github.com/CMPUT301F23T05/Omninventory/tree/main/Project/app/src/androidTest/java/com/example/omninventory)
 5. [Object-Oriented Design](https://github.com/CMPUT301F23T05/Omninventory/wiki/Part-3-%E2%80%90-UML-Diagram)
 6. [Product Backlog](https://github.com/orgs/CMPUT301F23T05/projects/5)
+    * Our [Backlog](https://github.com/orgs/CMPUT301F23T05/projects/5) has been updated to reflect current project progress, and our [User Stories](https://github.com/CMPUT301F23T05/Omninventory/wiki/Specifications#user-stories) page contains the updated status of each user story.
 7. UI Mockups & Storyboard Sequences
 8. Sprint Planning and Reviews
     * Our tasks assigned for each weekly sprint are recorded on the [Sprint Planning](https://github.com/CMPUT301F23T05/Omninventory/wiki/Sprint-Planning) page.
