@@ -33,7 +33,7 @@ Zachary Schmidt | zschmidt | ZacharySchmidt0
 6. [Product Backlog](https://github.com/orgs/CMPUT301F23T05/projects/5)
     * Our [Backlog](https://github.com/orgs/CMPUT301F23T05/projects/5) has been updated to reflect current project progress, and our [User Stories](https://github.com/CMPUT301F23T05/Omninventory/wiki/Specifications#user-stories) page contains the updated status of each user story.
 7. [UI Mockups & Storyboard Sequences](https://github.com/CMPUT301F23T05/Omninventory/wiki/Part-3-%E2%80%90-User-Storyboard-and-Interface-Mockups)
-    * We updated the storyboard sequences in response to the comment we received on our storyboards from Part 2 (added more detail to sort and filter screens).
+    * We updated the storyboard sequences in response to the comment we received on our storyboards from Part 2 (added more detail to sort and filter screens), and we also made some changes to our mockups to reflect the current design of our app.
 8. Sprint Planning and Reviews
     * Our tasks assigned for each weekly sprint are recorded on the [Sprint Planning](https://github.com/CMPUT301F23T05/Omninventory/wiki/Sprint-Planning) page.
     * Our notes from the weekly sprint reviews with our TA are recorded on the [Meeting Log](https://github.com/CMPUT301F23T05/Omninventory/wiki/Meeting-Log) page.
