@@ -71,4 +71,11 @@ A log of group meetings, any meeting minutes, and progress updates.
 * Created a demo plan and did a test run
 
 ## 2023-11-22 (Lab Demo)
-* 
+* Sprint planning:
+  * Patrick - continuing tags, delete tags functionality (not a user story but seems necessary), fixing bugs
+  * Castor - helping with profile, making sure dark mode works, photos stuff
+  * Zachary - barcode scanning
+  * Rose - profile
+  * Kevin - continuing test cases
+* Feedback within this week/next weekend
+* Deadline for next part is Dec 4
