@@ -65,3 +65,10 @@ A log of group meetings, any meeting minutes, and progress updates.
   * For Javadocs, just @author tag is fine
   * For sort by tags, also lexicographical
   * Our tag ordering system is fine
+
+## 2023-11-22 (Demo Planning Meeting)
+* Went over the app and our different sections
+* Created a demo plan and did a test run
+
+## 2023-11-22 (Lab Demo)
+* 
