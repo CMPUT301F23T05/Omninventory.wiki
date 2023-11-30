@@ -79,3 +79,24 @@ A log of group meetings, any meeting minutes, and progress updates.
   * Kevin - continuing test cases
 * Feedback within this week/next weekend
 * Deadline for next part is Dec 4
+
+## 2023-11-29 (Lab Stand-Up Meeting)
+* Not much progress
+* Questions:
+  * For barcode and serial number scanning, can the user scan the barcode/serial code by opening the android phone camera and detecting the barcode/serial number?
+  * Do we demo on an emulator or actual phone?
+  * When can we see feedback for Part 3? (Specifically UML diagram, code quality)
+* Feedback
+  * Issue with UI diagrams; sorted out
+  * Unit tests; need to add some tests in the 'unit test' folder, need to implement tests of internal app functionality without UI
+  * Will send us feedback once all is in
+* Scanning barcode: should be able to directly scan using phone camera
+* Get barcode, don't need to do lookup (but it would be cool). Should autofill serial number; don't need to worry about description lookup across different sites.
+  * TA will discuss this with other TAs and confirm.
+* Next week, presentation/demo; make sure you have a script, data prepared in Firestore, etc.
+  * Don't need to run tests during presentation.
+  * Don't need to show registration/signup, just login.
+* For demo, using a phone is better, but can also use emulator
+  * Mirror phone to laptop screen in Android Studio
+* Ensure code consistent with UML and storyboard
+* Can go test screenshare before demo, room typically open
