@@ -30,3 +30,14 @@ Kevin | Test Cases, Work on Sort/Filter UI
 Rose | Continuing US 06.01.01
 Patrick | US 03.04.01, US 03.05.01
 Zachary | US 05.01.01
+
+## 2023-11-29
+
+Person | Tasks Planned
+--- | ---
+Aron | US 05.02.01, Updating UML
+Castor | US 04.01.01, US 04.02.01, US 04.03.01, Dark Mode
+Kevin | Test Cases, Work on Sort/Filter UI
+Rose | Continuing US 06.01.01
+Patrick | US 03.04.01, US 03.05.01
+Zachary | US 05.01.01
