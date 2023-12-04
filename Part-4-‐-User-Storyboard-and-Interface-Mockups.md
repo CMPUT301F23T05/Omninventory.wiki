@@ -6,8 +6,8 @@
 
 ## Screen Mockups & Descriptions
 
-![Part 4 Update - Storyboard P1](https://github.com/CMPUT301F23T05/Omninventory/assets/29902882/b5943b7d-ae90-49f1-bdc2-5272a823d8b3)
+![Part 4 Update - Storyboard P1](https://github.com/CMPUT301F23T05/Omninventory/assets/29902882/76932ab8-d8ab-41ae-ac18-95bed535cde1)
 
 ## Storyboard Sequences
 
-![Part 4 Update - Storyboard P2](https://github.com/CMPUT301F23T05/Omninventory/assets/29902882/40feb582-3ba4-475a-a281-fc6e8463876c)
+![Part 4 Update - Storyboard P2](https://github.com/CMPUT301F23T05/Omninventory/assets/29902882/cc39b560-0d8a-4032-a86d-2c91ca71cce6)
