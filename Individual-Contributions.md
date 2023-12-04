@@ -50,7 +50,36 @@ Zachary Schmidt | zschmidt | ZacharySchmidt0
 8. Sprint Planning and Reviews
     * Generally, Castor kept track of sprint planning and meeting notes.
 9. Demonstration
+    * All members presented some part of the project during demonstration and contributed to planning.
+10. Tool Use
+    * All members consistently used Github to manage code.
+    * All members followed our system for collaborating on Github; we worked on individual branches (denoted by our names) and made pull requests with working code to `develop`. Before the deadline we pushed the final working project from `develop` to `halfway_point`.
+
+## Part 4 - Final Checkpoint
+
+1. Addressing Feedback
+    * Kevin added unit tests in response to feedback from Part 3.
+2. [Codebase](https://github.com/CMPUT301F23T05/Omninventory/tree/main/Project)
+    * We all contributed to the code of the app. Our individual breakdown of user stories and responsibilities is shown on our [Sprint Planning](https://github.com/CMPUT301F23T05/Omninventory/wiki/Sprint-Planning) page. As a more general description:
+        * Aron implemented the barcode scanning and barcode database lookup functionality.
+        * Castor implemented adding/uploading/displaying images, and did a some UI work (dark mode).
+        * Kevin wrote all of the app test cases.
+        * Patrick implemented sorting/filtering by tags.
+        * Rose implemented user profiles.
+3. [Code Documentation](https://github.com/CMPUT301F23T05/Omninventory/tree/main/doc/javadoc)
+    * We all documented our code as we wrote it and added Javadoc function headers.
+4. [Test Cases](https://github.com/CMPUT301F23T05/Omninventory/tree/main/Project/app/src/androidTest/java/com/example/omninventory)
+    * Kevin updated our UI tests extensively, and added unit tests in response to feedback from Part 3.
+5. [Object-Oriented Design](https://github.com/CMPUT301F23T05/Omninventory/wiki/Part-4-%E2%80%90-UML-Diagram)
+    * Aron updated our UML diagram with new classes added since Part 3.
+6. [Product Backlog](https://github.com/orgs/CMPUT301F23T05/projects/5)
+    * All members kept track of tasks using the Backlog and by assigning ourselves to the Issues we were working on.
+7. [UI Mockups & Storyboard Sequences](https://github.com/CMPUT301F23T05/Omninventory/wiki/Part-3-%E2%80%90-User-Storyboard-and-Interface-Mockups)
+    * Rose updated our UI mockups and storyboard sequences to match our current UI.
+8. Sprint Planning and Reviews
+    * Generally, Castor kept track of sprint planning and meeting notes.
+9. Demonstration
     * At the time of submitting this project, we have not yet done the demonstration; we intend to have all members present some part of the project during demonstration.
 10. Tool Use
     * All members consistently used Github to manage code.
-    * All members followed our system for collaborating on Github; we worked on individual branches (denoted by our names) and made pull requests with working code to `develop`. Before the deadline we pushed the final working project from `develop` to `main`.
+    * All members followed our system for collaborating on Github; we worked on individual branches (denoted by our names) and made pull requests with working code to `dev`. Before the deadline we pushed the final working project from `dev` to `main`.
