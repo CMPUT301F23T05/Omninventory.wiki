@@ -62,10 +62,11 @@ Zachary Schmidt | zschmidt | ZacharySchmidt0
 2. [Codebase](https://github.com/CMPUT301F23T05/Omninventory/tree/main/Project)
     * We all contributed to the code of the app. Our individual breakdown of user stories and responsibilities is shown on our [Sprint Planning](https://github.com/CMPUT301F23T05/Omninventory/wiki/Sprint-Planning) page. As a more general description:
         * Aron implemented the barcode scanning and barcode database lookup functionality.
-        * Castor implemented adding/uploading/displaying images, and did a some UI work (dark mode).
+        * Castor implemented adding/uploading/displaying images, and did some UI improvements (dark mode).
         * Kevin wrote all of the app test cases.
         * Patrick implemented sorting/filtering by tags.
         * Rose implemented user profiles.
+        * Zachary implemented the serial number scanning functionality.
 3. [Code Documentation](https://github.com/CMPUT301F23T05/Omninventory/tree/main/doc/javadoc)
     * We all documented our code as we wrote it and added Javadoc function headers.
 4. [Test Cases](https://github.com/CMPUT301F23T05/Omninventory/tree/main/Project/app/src/androidTest/java/com/example/omninventory)
