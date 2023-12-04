@@ -57,7 +57,7 @@ Zachary Schmidt | zschmidt | ZacharySchmidt0
     * We updated our UML diagram with new classes and modifications made since Part 3.
 6. [Product Backlog](https://github.com/orgs/CMPUT301F23T05/projects/5)
     * Our [Backlog](https://github.com/orgs/CMPUT301F23T05/projects/5) has been updated to reflect current project progress (complete), and our [User Stories](https://github.com/CMPUT301F23T05/Omninventory/wiki/Specifications#user-stories) page contains the updated status of each user story (all complete).
-7. [UI Mockups & Storyboard Sequences](https://github.com/CMPUT301F23T05/Omninventory/wiki/Part-3-%E2%80%90-User-Storyboard-and-Interface-Mockups)
+7. [UI Mockups & Storyboard Sequences](https://github.com/CMPUT301F23T05/Omninventory/wiki/Part-4-%E2%80%90-User-Storyboard-and-Interface-Mockups)
     * We made some changes to our mockups and storyboard sequences to reflect the current design of our app.
 8. Sprint Planning and Reviews
     * Our tasks assigned for each weekly sprint are recorded on the [Sprint Planning](https://github.com/CMPUT301F23T05/Omninventory/wiki/Sprint-Planning) page.
