@@ -43,15 +43,14 @@ Zachary Schmidt | zschmidt | ZacharySchmidt0
 (Individual member contributions to each deliverable are described on the [Individual Contributions](https://github.com/CMPUT301F23T05/Omninventory/wiki/Individual-Contributions) page.)
 
 ### Part 4 - Final Checkpoint
-(**tentative as of writing on 2023-12-03**)
 1. Addressing Feedback
   * One thing we missed in Part 3 was unit tests; we had UI tests, but not unit tests. We added those in response to the feedback we received.
   * We did not receive feedback for Code Quality or Documentation by the day before the Part 4 deadline, and if there was any feedback there we were unable to address it.
-2. [Codebase](https://github.com/CMPUT301F23T05/Omninventory/tree/main/Project)
-    * The codebase is contained in the `main` branch of our repository, in the `Project/` directory.
-3. [Code Documentation](https://github.com/CMPUT301F23T05/Omninventory/tree/main/doc/javadoc)
+2. [Codebase](https://github.com/CMPUT301F23T05/Omninventory/tree/prod/Project)
+    * The codebase is contained in the `prod` branch of our repository, in the `Project/` directory.
+3. [Code Documentation](https://github.com/CMPUT301F23T05/Omninventory/tree/prod/doc/javadoc)
     * Our Javadocs are stored in the `docs/javadoc/` directory. We also aimed to ensure our code was well-documented throughout development.
-4. [Test Cases](https://github.com/CMPUT301F23T05/Omninventory/tree/main/Project/app/src/androidTest/java/com/example/omninventory)
+4. [Test Cases](https://github.com/CMPUT301F23T05/Omninventory/tree/prod/Project/app/src/androidTest/java/com/example/omninventory)
     * In response to the feedback on Part 3, we added unit tests alongside our UI tests (as well as more UI tests).
 5. [Object-Oriented Design](https://github.com/CMPUT301F23T05/Omninventory/wiki/Part-4-%E2%80%90-UML-Diagram)
     * We updated our UML diagram with new classes and modifications made since Part 3.
