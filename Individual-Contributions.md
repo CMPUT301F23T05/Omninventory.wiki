@@ -75,7 +75,7 @@ Zachary Schmidt | zschmidt | ZacharySchmidt0
     * Aron updated our UML diagram with new classes added since Part 3.
 6. [Product Backlog](https://github.com/orgs/CMPUT301F23T05/projects/5)
     * All members kept track of tasks using the Backlog and by assigning ourselves to the Issues we were working on.
-7. [UI Mockups & Storyboard Sequences](https://github.com/CMPUT301F23T05/Omninventory/wiki/Part-3-%E2%80%90-User-Storyboard-and-Interface-Mockups)
+7. [UI Mockups & Storyboard Sequences](https://github.com/CMPUT301F23T05/Omninventory/wiki/Part-4-%E2%80%90-User-Storyboard-and-Interface-Mockups)
     * Rose updated our UI mockups and storyboard sequences to match our current UI.
 8. Sprint Planning and Reviews
     * Generally, Castor kept track of sprint planning and meeting notes.
